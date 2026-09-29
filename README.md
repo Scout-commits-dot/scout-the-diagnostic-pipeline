@@ -10,9 +10,11 @@ SCOUT observes publicly reported technical problems, turns them into traceable e
 
 SCOUT is being built to connect real developer problems with evidence-based technical understanding.
 
+The goal is to create a single, traceable source of truth that connects developer-reported problems, technical evidence, diagnosis, action, and outcomes.
+
 A typical SCOUT pipeline is:
 
-
+```text
 Real developer problem
         ↓
 Discovery
@@ -28,7 +30,7 @@ Action
 Delivery
         ↓
 Outcome
-
+```
 
 SCOUT is designed to keep the original problem, source, evidence, diagnosis, action, and outcome connected and traceable.
 
