@@ -1,0 +1,7 @@
+/target/
+.scout/
+*.db
+*.db-shm
+*.db-wal
+.env
+.diagnostics/

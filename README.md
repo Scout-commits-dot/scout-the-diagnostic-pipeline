@@ -6,6 +6,10 @@ SCOUT observes publicly reported technical problems, turns them into traceable e
 
 **Detect → Diagnose → Understand → Solve**
 
+## SCOUT in Action
+
+![SCOUT diagnostic demonstration](assets/scout-demo.gif)
+
 ## What SCOUT Does
 
 SCOUT is being built to connect real developer problems with evidence-based technical understanding.
@@ -50,25 +54,25 @@ SCOUT executes primarily on the user's local machine.
 
 The local machine is the primary runtime for:
 
-* data processing
-* intelligence
-* AI inference
-* repository analysis
-* sandbox execution
-* lead/version management
-* event pipelines
+- Data processing
+- Intelligence
+- AI inference
+- Repository analysis
+- Sandbox execution
+- Lead/version management
+- Event pipelines
 
 Cloud services may be added later as optional extensions.
 
 ## Engines
 
-* SCOUT Intercept
-* SCOUT Inspect
-* SCOUT Audit
-* SCOUT Ledger
-* SCOUT Sandbox
-* SCOUT Link
-* SCOUT Forge
+- SCOUT Intercept
+- SCOUT Inspect
+- SCOUT Audit
+- SCOUT Ledger
+- SCOUT Sandbox
+- SCOUT Link
+- SCOUT Forge
 
 ## Current Status
 
@@ -80,10 +84,11 @@ SCOUT currently includes a working event pipeline and diagnostic architecture, w
 
 SCOUT is being built as a diagnostic system that can move from:
 
-**signal → evidence → diagnosis → useful action**
+**Signal → Evidence → Diagnosis → Useful Action**
 
 while keeping the original source and resulting activity traceable.
 
 ## License
 
 MIT
+
